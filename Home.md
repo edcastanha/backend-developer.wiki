@@ -1,7 +1,9 @@
-# Bem vindo ao repositório submetido ao teste Backend Developer PHP 7 - ORM
+# Backend Developer PHP 7 - ORM
 
-## Abaixo teremos descritivo sobre as atividades propostas e em seguida instruções para rodar o projeto
-**STACK**
+Neste projeto de estudo de caso foi criado API para recebimento de arquivo no formato "txt" de tratamento das informações contidas no mesmo.
+Podemos verificar no descritivo sobre as ferramentas e atividades necessárias para o desenvolvimento e em seguida instruções para rodar o projeto.
+
+## **STACK**
 * _PHP 7.4_
 * _Apache2_
 * _Redis_
